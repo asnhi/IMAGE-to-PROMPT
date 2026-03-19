@@ -1,0 +1,5 @@
+{
+  "name": "Image -> Prompt (Sophia)",
+  "description": "An AI tool that analyzes an image and generates a highly detailed prompt to recreate the image while allowing for face replacement.",
+  "requestFramePermissions": []
+}
